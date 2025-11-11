@@ -3,7 +3,7 @@ import { Button } from "../ui/button";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "../ui/accordion";
-import { Mail, MessageSquare, Phone, Send, MapPin, Headphones, Clock } from "lucide-react";
+import { Mail, MessageSquare, Phone, Send, Headphones, Clock } from "lucide-react";
 import { toast } from "sonner";
 
 export function ContactSupport() {
@@ -315,7 +315,7 @@ export function ContactSupport() {
         </div>
       </section>
 
-      <style jsx>{`
+      <style>{`
         @keyframes float {
           0%, 100% { transform: translateY(0px); }
           50% { transform: translateY(-12px); }
