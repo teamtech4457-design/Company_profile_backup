@@ -98,7 +98,7 @@ export function Footer({ onNavigate }: FooterProps) {
               <ul className="space-y-3">
                 {legalLinks.map((item, index) => (
                   <li key={index}>
-                    {item.href ? (
+                    {item.href? (
                       <a
                         href={item.href}
                         className="text-muted-foreground hover:text-purple-400 transition-colors text-sm group flex items-center"
