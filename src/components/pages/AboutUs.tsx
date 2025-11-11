@@ -1,5 +1,5 @@
 import { Target, Eye, Heart, Users, Award, Rocket } from "lucide-react";
-import { FloatingGeometry } from "../FloatingGeometry";
+//import { FloatingGeometry } from "../FloatingGeometry";
 import { ReferralChain3D } from "../ReferralChain3D";
 
 export function AboutUs() {
